@@ -152,6 +152,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Automated extraction, transformation, and analysis of information from documents to make their content usable by software systems.
 
 - <img src="https://avatars.githubusercontent.com/u/166614754?s=200&v=4" height="14"/> [Adeu](https://github.com/dealfluence/adeu) - Automated DOCX Redlining Engine and "Virtual DOM" for Microsoft Word. Enables agents to read, diff, edit, and negotiate contracts locally or via live COM interop.
+- <img src="https://gixo.ai/images/logo/gixo-mark-512.png" height="14"/> [Gixo](https://github.com/gixo-ai/gixo-mcp) - Remote MCP servers (Streamable HTTP, OAuth 2.1) for building and exporting presentations ([Gixo Lumen](https://gixo.ai/docs/mcp/lumen)), drafting proposals and checking RFP coverage ([Gixo Arc](https://gixo.ai/docs/mcp/arc)), and running contract review checks ([Gixo Lex](https://gixo.ai/docs/mcp/lex)).
 
 
 <br />
